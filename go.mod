@@ -1,4 +1,4 @@
-module github.com/gdamore/tcell/v3
+module github.com/stefanhaller/tcell/v3
 
 go 1.26.0
 

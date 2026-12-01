@@ -26,8 +26,8 @@ import (
 	"os/exec"
 	"runtime"
 
-	"github.com/gdamore/tcell/v3"
-	"github.com/gdamore/tcell/v3/color"
+	"github.com/stefanhaller/tcell/v3"
+	"github.com/stefanhaller/tcell/v3/color"
 )
 
 var defStyle tcell.Style

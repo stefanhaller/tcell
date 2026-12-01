@@ -17,7 +17,7 @@ package tcell
 import (
 	"testing"
 
-	"github.com/gdamore/tcell/v3/vt"
+	"github.com/stefanhaller/tcell/v3/vt"
 )
 
 func BenchmarkSetContent(b *testing.B) {

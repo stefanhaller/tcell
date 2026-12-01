@@ -19,8 +19,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/gdamore/tcell/v3/color"
-	"github.com/gdamore/tcell/v3/vt"
+	"github.com/stefanhaller/tcell/v3/color"
+	"github.com/stefanhaller/tcell/v3/vt"
 )
 
 // This file implements various tests of the emulator.  Much of these tests

@@ -34,8 +34,8 @@ import (
 	"unicode/utf8"
 
 	gencoding "github.com/gdamore/encoding"
-	"github.com/gdamore/tcell/v3/color"
-	"github.com/gdamore/tcell/v3/vt"
+	"github.com/stefanhaller/tcell/v3/color"
+	"github.com/stefanhaller/tcell/v3/vt"
 	"golang.org/x/text/encoding"
 	"golang.org/x/text/transform"
 )

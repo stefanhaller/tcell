@@ -19,7 +19,7 @@ import (
 	"unicode/utf8"
 
 	"github.com/clipperhouse/uax29/v2/graphemes"
-	"github.com/gdamore/tcell/v3/color"
+	"github.com/stefanhaller/tcell/v3/color"
 )
 
 func TestCursorStyleHelpers(t *testing.T) {

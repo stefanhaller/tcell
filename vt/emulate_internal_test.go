@@ -18,7 +18,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gdamore/tcell/v3/color"
+	"github.com/stefanhaller/tcell/v3/color"
 )
 
 type noMouseBackend struct {

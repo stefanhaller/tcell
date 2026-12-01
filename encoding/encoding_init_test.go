@@ -16,7 +16,7 @@ package encoding
 import (
 	"testing"
 
-	"github.com/gdamore/tcell/v3"
+	"github.com/stefanhaller/tcell/v3"
 )
 
 func TestGBK(t *testing.T) {

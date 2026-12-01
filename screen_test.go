@@ -20,7 +20,7 @@ import (
 	"testing"
 	"unicode/utf8"
 
-	"github.com/gdamore/tcell/v3/vt"
+	"github.com/stefanhaller/tcell/v3/vt"
 )
 
 func TestSetContent(t *testing.T) {

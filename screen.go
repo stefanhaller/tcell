@@ -18,7 +18,7 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/gdamore/tcell/v3/color"
+	"github.com/stefanhaller/tcell/v3/color"
 )
 
 // Screen represents the physical (or emulated) screen.

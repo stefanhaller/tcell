@@ -25,8 +25,8 @@ import (
 	"time"
 
 	gencoding "github.com/gdamore/encoding"
-	"github.com/gdamore/tcell/v3/tty"
-	"github.com/gdamore/tcell/v3/vt"
+	"github.com/stefanhaller/tcell/v3/tty"
+	"github.com/stefanhaller/tcell/v3/vt"
 	"golang.org/x/text/encoding"
 	"golang.org/x/text/encoding/charmap"
 	"golang.org/x/text/encoding/japanese"

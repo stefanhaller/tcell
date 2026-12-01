@@ -18,7 +18,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/gdamore/tcell/v3/vt"
+	"github.com/stefanhaller/tcell/v3/vt"
 )
 
 func TestPixelSize(t *testing.T) {
